@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Aluno</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Aluno</h1>
+    <form id="alunoForm" enctype="multipart/form-data">
+      <label>
+        Nome completo
+        <input type="text" name="nome_completo" maxlength="100" required />
+      </label>
+      <label>
+        Usuário de acesso
+        <input type="text" name="usuario_acesso" maxlength="20" required />
+      </label>
+      <label>
+        Senha
+        <input type="password" name="senha" minlength="8" required />
+      </label>
+      <label>
+        Email
+        <input type="email" name="email_aluno" maxlength="255" required />
+      </label>
+      <label>
+        Observação
+        <textarea name="observacao" maxlength="500" rows="4"></textarea>
+      </label>
+      <label>
+        Foto (opcional)
+        <input type="file" name="foto" accept="image/*" />
+      </label>
+      <button type="submit">Registrar</button>
+      <p class="message" id="message"></p>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

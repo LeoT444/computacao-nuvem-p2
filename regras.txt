@@ -1,0 +1,24 @@
+Front end
+Escolha uma linguagem e framework de desenvolvimento web (a seu critério). 
+
+Desenvolva uma aplicação web completa que inclua: 
+
+Front-end (HTML/CSS/JavaScript): Um formulário intuitivo para a inserção dos dados do aluno (nome_completo, usuario_acesso, senha_hash, email_aluno, observacao).  
+
+Inclua validações básicas no lado do cliente (e.g., campos obrigatórios, formato de e-mail). 
+
+ 
+
+Back-end: 
+
+Um endpoint (API) para receber os dados do formulário. 
+
+Implemente a conexão robusta com o banco de dados MySQL (db_xxxx). 
+
+Antes de gravar a senha: Implemente um mecanismo de hashing para a senha (e.g., bcrypt) para garantir que a senha nunca seja armazenada em texto claro no banco de dados. 
+
+Valide os dados recebidos do front-end no lado do servidor (além das validações do cliente). 
+
+Insira os novos registros na tabela alunos. 
+
+Retorne uma resposta apropriada ao front-end (sucesso/erro, mensagens claras). 
